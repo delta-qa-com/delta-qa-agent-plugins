@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.delta-qa/delta-qa",
+  "title": "Delta-QA",
+  "description": "Your AI agent writes web regression tests; Delta-QA replays them and shows what changed.",
+  "repository": {
+    "url": "https://github.com/delta-qa-com/delta-qa-agent-plugins",
+    "source": "github"
+  },
+  "version": "3.6.4",
+  "websiteUrl": "https://delta-qa.com/en/mcp-server/?utm_source=mcp-registry&utm_medium=directory&utm_content=mcp",
+  "icons": [
+    {
+      "src": "https://delta-qa.com/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.delta-qa.com/api/mcp/v1"
+    }
+  ]
+}
