@@ -31,14 +31,32 @@ connector cannot delete a journey.
 
 ## Install
 
+Tested on 28 December 2026 with the clients below: browser sign-in (OAuth), the 11 tools listed,
+and a journey created, captured and validated on a demo site.
+
 ### Claude Code
 
 ```bash
 claude mcp add --transport http delta-qa https://app.delta-qa.com/api/mcp/v1
 ```
 
-<!-- Other clients (claude.ai, ChatGPT, Codex, Cursor, VS Code, Windsurf, Gemini CLI) are added
-     here once each one has passed the test in Delta-QA's checklist. -->
+Then run `/mcp` in Claude Code (or `claude mcp login delta-qa`) and sign in to Delta-QA in your
+browser.
+
+### Codex CLI
+
+```bash
+codex mcp add delta-qa --url https://app.delta-qa.com/api/mcp/v1
+```
+
+Codex opens your browser to sign in to Delta-QA. It asks for your approval before writing the
+steps of a journey or replaying it. For unattended runs (CI), add
+`default_tools_approval_mode = "approve"` under `[mcp_servers.delta-qa]` in `~/.codex/config.toml`.
+
+### Other clients
+
+Delta-QA is a remote MCP server with OAuth sign-in. Other clients will be listed here once each
+one has passed the same test.
 
 ## Try it
 
