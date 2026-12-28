@@ -36,6 +36,15 @@ and a journey created, captured and validated on a demo site.
 
 ### Claude Code
 
+As a plugin (the MCP server plus a skill that guides your agent through a journey):
+
+```text
+/plugin marketplace add delta-qa-com/delta-qa-agent-plugins
+/plugin install delta-qa@delta-qa
+```
+
+Or add the MCP server only:
+
 ```bash
 claude mcp add --transport http delta-qa https://app.delta-qa.com/api/mcp/v1
 ```
