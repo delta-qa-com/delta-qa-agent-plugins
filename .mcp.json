@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "delta-qa": {
+      "type": "http",
+      "url": "https://app.delta-qa.com/api/mcp/v1"
+    }
+  }
+}

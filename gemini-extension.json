@@ -1,0 +1,11 @@
+{
+  "name": "delta-qa",
+  "version": "3.6.4",
+  "description": "Your AI agent creates regression journeys for your website; Delta-QA replays every step in a real browser, photographs it, and only validates what actually worked.",
+  "mcpServers": {
+    "delta-qa": {
+      "httpUrl": "https://app.delta-qa.com/api/mcp/v1"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

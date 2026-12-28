@@ -1,0 +1,11 @@
+{
+  "name": "delta-qa",
+  "owner": { "name": "Delta-QA", "url": "https://delta-qa.com" },
+  "plugins": [
+    {
+      "name": "delta-qa",
+      "source": "./",
+      "description": "Connect Claude Code to Delta-QA: create, fix, validate and verify regression journeys on your website."
+    }
+  ]
+}
