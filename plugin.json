@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "delta-qa",
+  "version": "3.6.4",
+  "description": "Your AI agent creates regression journeys for your website; Delta-QA replays every step in a real browser, photographs it, and only validates what actually worked.",
+  "author": {
+    "name": "Delta-QA",
+    "url": "https://delta-qa.com"
+  },
+  "homepage": "https://delta-qa.com/en/mcp-server/",
+  "repository": "https://github.com/delta-qa-com/delta-qa-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "regression-testing",
+    "visual-regression",
+    "web"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Delta-QA",
+        "shortDescription": "Regression tests for websites",
+        "longDescription": "Delta-QA checks, at every release, what changed on the screens of your website or web app.\n\nWith this plugin, your AI agent sets up the regression tests for you. Ask in plain English, for example \"create a regression test of the sign-up flow on https://example.com\". The agent creates the journey, writes its steps, and asks Delta-QA to replay them in its own browser, on your real site, with a photo of every step.\n\nNothing is validated on trust. A step that does not replay fails the capture, and Delta-QA names the step to fix, so the agent can correct it and try again. Once the capture is complete, the journey becomes your reference.\n\nAt every release, the agent (or your pipeline) asks Delta-QA to verify the journey. Delta-QA replays it, compares each photo with the reference, and returns the differences. The comparison is deterministic: the same difference always gets the same verdict.\n\nWhat you can ask your agent:\n- create a journey (sign-up, login, checkout, a key page) and validate it;\n- fix a step that fails;\n- verify a journey after a deployment and read what changed;\n- list the journeys of a workspace and their status;\n- open the report of a verification in Delta-QA.\n\nJourneys stay readable and editable without code in the Delta-QA app, so a designer, a product owner or a QA lead can review what the agent built.\n\nSafety: the agent acts in one workspace at a time, with at most your own role, and you can revoke its access at any time. Values marked sensitive (passwords, card numbers) are stored encrypted and never returned to the agent. The plugin cannot delete a journey.\n\nDelta-QA tests websites and web apps only, not native mobile apps.",
+        "developerName": "LAYA CONSEIL",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Create regression journeys for a website",
+          "Replay and photograph every step in a real browser",
+          "Verify journeys after a deployment",
+          "List journeys and their status"
+        ],
+        "websiteURL": "https://delta-qa.com/en/mcp-server/?utm_source=openai-directory&utm_medium=directory&utm_content=mcp",
+        "supportURL": "https://delta-qa.com/en/support/",
+        "privacyPolicyURL": "https://delta-qa.com/en/privacy/",
+        "termsOfServiceURL": "https://delta-qa.com/en/terms/",
+        "defaultPrompt": [
+          "Create a regression test of the login page of my website and validate it.",
+          "We just deployed. Verify my journeys and tell me what changed.",
+          "The capture of my checkout journey failed. Fix the failing step and capture again."
+        ],
+        "brandColor": "#AD1457",
+        "brandColorDark": "#F06292",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
