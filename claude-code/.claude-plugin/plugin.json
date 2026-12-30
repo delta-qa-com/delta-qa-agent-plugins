@@ -1,12 +1,24 @@
 {
   "name": "delta-qa",
+  "displayName": "Delta-QA",
   "version": "3.6.4",
   "description": "Your AI agent creates regression journeys for your website; Delta-QA replays every step in a real browser, photographs it, and only validates what actually worked.",
-  "author": { "name": "Delta-QA", "url": "https://delta-qa.com" },
+  "author": {
+    "name": "Delta-QA",
+    "url": "https://delta-qa.com"
+  },
   "homepage": "https://delta-qa.com/en/mcp-server/",
   "privacyPolicyUrl": "https://delta-qa.com/en/privacy/",
+  "termsOfServiceUrl": "https://delta-qa.com/en/terms/",
+  "supportUrl": "https://delta-qa.com/en/support/",
+  "documentationUrl": "https://delta-qa.com/en/mcp-server/",
   "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/delta-qa-com/delta-qa-agent-plugins",
   "license": "MIT",
-  "keywords": ["mcp", "regression-testing", "visual-regression", "web"]
+  "keywords": [
+    "mcp",
+    "regression-testing",
+    "visual-regression",
+    "web"
+  ]
 }
