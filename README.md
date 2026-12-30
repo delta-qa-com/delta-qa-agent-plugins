@@ -73,6 +73,10 @@ one has passed the same test.
 
 ## This repository
 
+- `claude-code/`: the Claude Code plugin (MCP server and skill), listed by
+  `.claude-plugin/marketplace.json`.
+- `plugin.json`, `mcp.json`, `assets/`, `skills/`: the portable plugin package (agent-plugins.org).
+- `gemini-extension.json`, `GEMINI.md`: the Gemini CLI extension.
 - `server.json`: the listing of the server in the official MCP Registry, published by
   `.github/workflows/publish-mcp-registry.yml` when a `v*` tag is pushed.
 

@@ -1,11 +1,14 @@
 {
   "name": "delta-qa",
-  "owner": { "name": "Delta-QA", "url": "https://delta-qa.com" },
+  "owner": {
+    "name": "Delta-QA",
+    "url": "https://delta-qa.com"
+  },
   "description": "Delta-QA for Claude Code: the MCP server and a skill to create, validate and verify regression journeys on your website.",
   "plugins": [
     {
       "name": "delta-qa",
-      "source": "./",
+      "source": "./claude-code",
       "description": "Connect Claude Code to Delta-QA: create, fix, validate and verify regression journeys on your website."
     }
   ]
